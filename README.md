@@ -103,7 +103,7 @@ Final-year E&TC Engineering student building agentic AI systems and full stack w
 
 **Tooling**
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, VS Code, Postman"/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,idea,postman" alt="Git, GitHub, Linux, VS Code, IntelliJ IDEA, Postman"/>
 
 </div>
 <br/>
