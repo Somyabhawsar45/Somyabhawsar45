@@ -2,10 +2,10 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0F172A&height=190&section=header&text=Somya%20Bhawsar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Shipping%20real%20systems,%20not%20demos&descAlignY=55&descSize=17" width="100%"/>
 
 <a href="https://github.com/Somyabhawsar45">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=620&lines=Building+agentic+AI+systems+with+LangGraph;RAG+you+can+check%3A+page-level+citations;Multi-agent+research+with+a+critic+loop;Full+stack%3A+React+%C2%B7+Node+%C2%B7+FastAPI;Open+to+SDE+roles" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=620&lines=Building+agentic+AI+systems+with+LangGraph;RAG+you+can+check%3A+page-level+citations;Multi-agent+research+with+a+critic+loop;Full+stack%3A+React+%C2%B7+Spring+Boot+%C2%B7+Node+%C2%B7+FastAPI;Open+to+SDE+roles" alt="Typing intro"/>
 </a>
 
-**Full Stack Developer &nbsp;·&nbsp; Agentic AI (LangGraph / Groq / FAISS) &nbsp;·&nbsp; MERN**
+**Full Stack Developer &nbsp;·&nbsp; Java & Spring Boot &nbsp;·&nbsp; Agentic AI (LangGraph / Groq / FAISS) &nbsp;·&nbsp; MERN**
 
 <br/>
 
@@ -26,7 +26,7 @@ Final-year E&TC Engineering student building agentic AI systems and full stack w
 - 🧠 Built **Netra AI**, an agentic assistant with web search, PDF answers with page citations and multi-agent deep research
 - 🎓 Shipped **Scholr**, a full MERN EdTech platform with real payments, CI, and RBAC
 - 📰 Built **NewsSync**, a news app with AI-generated perspectives and a TF-IDF recommender
-- ⚙️ Comfortable across the stack — React/Tailwind on the frontend, Node/FastAPI on the backend
+- ⚙️ Comfortable across the stack — React/Next.js on the frontend, Spring Boot, Node and FastAPI on the backend
 - 🎯 Actively interviewing for SDE roles — strong in DSA, systems fundamentals, and full stack delivery
 
 <table>
@@ -56,17 +56,25 @@ Final-year E&TC Engineering student building agentic AI systems and full stack w
 
 **Languages & Core**
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=python,js,cpp" alt="Python, JavaScript, C++"/>
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,cpp" alt="Python, Java, JavaScript, TypeScript, C++"/>
 <br/><br/>
 
 **Frontend**
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=react,tailwind,html,css" alt="React, Tailwind, HTML, CSS"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,bootstrap,html,css" alt="React, Next.js, Redux, Tailwind, Bootstrap, HTML, CSS"/>
 <br/><br/>
 
 **Backend & Data**
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,postgres,supabase,sqlite,redis" alt="Node, Express, FastAPI, MongoDB, Postgres, Supabase, SQLite, Redis"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql,postgres,supabase,sqlite,redis" alt="Node, Express, FastAPI, MongoDB, MySQL, Postgres, Supabase, SQLite, Redis"/>
+<br/><br/>
+
+**Java & Spring**
+<br/><br/>
+![Java](https://img.shields.io/badge/Java-1E3A8A?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-1E3A8A?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate_/_JPA-1E3A8A?style=for-the-badge&logo=hibernate&logoColor=white)
 <br/><br/>
 
 **AI / Agentic**
@@ -81,9 +89,10 @@ Final-year E&TC Engineering student building agentic AI systems and full stack w
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 <br/><br/>
 
-**Payments, Deployment & CI**
+**Cloud, Payments & Deployment**
 <br/><br/>
 ![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-1E3A8A?style=for-the-badge&logo=render&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-1E3A8A?style=for-the-badge&logo=docker&logoColor=white)
@@ -178,23 +187,6 @@ A full-stack news aggregator with AI-generated perspectives, article Q&A, and a 
 
 [![Live](https://img.shields.io/badge/🔗_Live-newzapp--nine.vercel.app-2563EB?style=for-the-badge)](https://newzapp-nine.vercel.app/)
 [![Repo](https://img.shields.io/badge/📦_Repo-Newzapp-1E3A8A?style=for-the-badge)](https://github.com/Somyabhawsar45/Newzapp)
-
-<br/>
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Somyabhawsar45&theme=prussian" alt="Contributions"/>
-
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Somyabhawsar45&theme=prussian" alt="Repos per language"/>
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Somyabhawsar45&theme=prussian" alt="Most commit language"/>
-
-<img width="95%" src="https://raw.githubusercontent.com/Somyabhawsar45/Somyabhawsar45/output/github-snake-navy.svg" alt="Contribution snake"/>
-
-<img height="170" src="https://streak-stats.demolab.com?user=Somyabhawsar45&hide_border=true&background=0F172A&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&stroke=1E3A8A" alt="GitHub streak"/>
-
-</div>
 
 <br/>
 <div align="center">
