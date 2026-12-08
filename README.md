@@ -66,7 +66,7 @@ Final-year E&TC Engineering student building agentic AI systems and full stack w
 
 **Backend & Data**
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql,postgres,supabase,sqlite,redis" alt="Node, Express, FastAPI, MongoDB, MySQL, Postgres, Supabase, SQLite, Redis"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql,postgres,supabase,firebase,sqlite,redis" alt="Node, Express, FastAPI, MongoDB, MySQL, Postgres, Supabase, Firebase, SQLite, Redis"/>
 <br/><br/>
 
 **Java & Spring**
@@ -75,6 +75,7 @@ Final-year E&TC Engineering student building agentic AI systems and full stack w
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-1E3A8A?style=for-the-badge&logo=springsecurity&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate_/_JPA-1E3A8A?style=for-the-badge&logo=hibernate&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-1E3A8A?style=for-the-badge)
 <br/><br/>
 
 **AI / Agentic**
@@ -82,6 +83,7 @@ Final-year E&TC Engineering student building agentic AI systems and full stack w
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1E3A8A?style=for-the-badge)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
 ![FAISS](https://img.shields.io/badge/FAISS-1E3A8A?style=for-the-badge)
 ![Tavily](https://img.shields.io/badge/Tavily-1E3A8A?style=for-the-badge)
 ![LangSmith](https://img.shields.io/badge/LangSmith-1E3A8A?style=for-the-badge)
