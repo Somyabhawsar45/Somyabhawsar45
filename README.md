@@ -14,17 +14,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-1E3A8A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Somyabhawsar45)
 [![Try Netra](https://img.shields.io/badge/▶_Try_Netra_AI-2563EB?style=for-the-badge)](https://netra-agent.streamlit.app)
 
-<br/>
-
-<table>
-<tr>
-<td align="center" width="150"><h3>3</h3><sub>live projects</sub></td>
-<td align="center" width="150"><h3>4</h3><sub>AI agent modes</sub></td>
-<td align="center" width="150"><h3>95%</h3><sub>right page first in RAG evals</sub></td>
-<td align="center" width="150"><h3>280+</h3><sub>automated tests in CI</sub></td>
-</tr>
-</table>
-
 <img src="https://komarev.com/ghpvc/?username=Somyabhawsar45&color=1E3A8A&style=flat-square&label=Profile+views" alt="Profile views"/>
 
 </div>
@@ -40,52 +29,83 @@ Final-year E&TC Engineering student building agentic AI systems and full stack w
 - ⚙️ Comfortable across the stack — React/Next.js on the frontend, Spring Boot, Node and FastAPI on the backend
 - 🎯 Actively interviewing for SDE roles — strong in DSA, systems fundamentals, and full stack delivery
 
-```java
-public class Somya {
-    String role      = "Full Stack Developer · Agentic AI";
-    String[] stack   = { "Java", "Spring Boot", "React", "Node", "LangGraph" };
-    String workingOn = "Netra AI: agent evals, retrieval quality, multi-agent research";
-    String learning  = "System design, LLM observability";
-    String openTo    = "SDE / AI engineer roles and internships";
-}
-```
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:3B82F6,100:0F172A&height=3" width="100%"/>
-
-## 🛠 Tech Stack
-
 <table>
 <tr>
-<td width="170"><b>💻 Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=python,java,js,ts,cpp&perline=12" alt="Python, Java, JavaScript, TypeScript, C++"/></td>
+<td>🔭 <b>Working on</b></td>
+<td>Netra AI: agent evals, retrieval quality and multi-agent research</td>
 </tr>
 <tr>
-<td width="170"><b>🎨 Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,bootstrap,html,css&perline=12" alt="React, Next.js, Redux, Tailwind, Bootstrap, HTML, CSS"/></td>
+<td>🌱 <b>Learning</b></td>
+<td>Agent evaluation, LLM observability, system design</td>
 </tr>
 <tr>
-<td width="170"><b>🗄️ Backend & Data</b></td>
-<td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql,postgres,supabase,firebase,sqlite,redis&perline=12" alt="Node, Express, FastAPI, MongoDB, MySQL, Postgres, Supabase, Firebase, SQLite, Redis"/></td>
+<td>🤝 <b>Open to</b></td>
+<td>SDE / AI engineer roles and internships</td>
 </tr>
 <tr>
-<td width="170"><b>☕ Java & Spring</b></td>
-<td><img src="https://img.shields.io/badge/Java-1E3A8A?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/> <img src="https://img.shields.io/badge/Spring_Security-1E3A8A?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security"/> <img src="https://img.shields.io/badge/Hibernate_/_JPA-1E3A8A?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate / JPA"/> <img src="https://img.shields.io/badge/Microservices-1E3A8A?style=for-the-badge" alt="Microservices"/></td>
-</tr>
-<tr>
-<td width="170"><b>🧠 AI / Agentic</b></td>
-<td><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/> <img src="https://img.shields.io/badge/LangGraph-1E3A8A?style=for-the-badge" alt="LangGraph"/> <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq"/> <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge" alt="OpenAI"/> <img src="https://img.shields.io/badge/FAISS-1E3A8A?style=for-the-badge" alt="FAISS"/> <img src="https://img.shields.io/badge/Tavily-1E3A8A?style=for-the-badge" alt="Tavily"/> <img src="https://img.shields.io/badge/LangSmith-1E3A8A?style=for-the-badge" alt="LangSmith"/> <img src="https://img.shields.io/badge/MCP-1E3A8A?style=for-the-badge" alt="MCP"/></td>
-</tr>
-<tr>
-<td width="170"><b>☁️ Cloud & Deployment</b></td>
-<td><img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge" alt="AWS"/> <img src="https://img.shields.io/badge/Docker-1E3A8A?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/> <img src="https://img.shields.io/badge/Render-1E3A8A?style=for-the-badge&logo=render&logoColor=white" alt="Render"/> <img src="https://img.shields.io/badge/GitHub_Actions-1E3A8A?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white" alt="Razorpay"/></td>
-</tr>
-<tr>
-<td width="170"><b>🛠️ Tooling</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,linux,vscode,idea,postman&perline=12" alt="Git, Linux, VS Code, IntelliJ IDEA, Postman"/></td>
+<td>📫 <b>Reach me</b></td>
+<td><a href="mailto:somyabhawsar194@gmail.com">somyabhawsar194@gmail.com</a></td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:3B82F6,100:0F172A&height=3" width="100%"/>
+<br/>
+
+## 🛠 Tech Stack
+
+<div align="center">
+
+**Languages & Core**
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,cpp" alt="Python, Java, JavaScript, TypeScript, C++"/>
+<br/><br/>
+
+**Frontend**
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,bootstrap,html,css" alt="React, Next.js, Redux, Tailwind, Bootstrap, HTML, CSS"/>
+<br/><br/>
+
+**Backend & Data**
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql,postgres,supabase,firebase,sqlite,redis" alt="Node, Express, FastAPI, MongoDB, MySQL, Postgres, Supabase, Firebase, SQLite, Redis"/>
+<br/><br/>
+
+**Java & Spring**
+<br/><br/>
+![Java](https://img.shields.io/badge/Java-1E3A8A?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-1E3A8A?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate_/_JPA-1E3A8A?style=for-the-badge&logo=hibernate&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-1E3A8A?style=for-the-badge)
+<br/><br/>
+
+**AI / Agentic**
+<br/><br/>
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1E3A8A?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-1E3A8A?style=for-the-badge)
+![Tavily](https://img.shields.io/badge/Tavily-1E3A8A?style=for-the-badge)
+![LangSmith](https://img.shields.io/badge/LangSmith-1E3A8A?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-1E3A8A?style=for-the-badge)
+<br/><br/>
+
+**Cloud, Payments & Deployment**
+<br/><br/>
+![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-1E3A8A?style=for-the-badge&logo=render&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1E3A8A?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1E3A8A?style=for-the-badge&logo=githubactions&logoColor=white)
+<br/><br/>
+
+**Tooling**
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=git,linux,vscode,idea,postman" alt="Git, Linux, VS Code, IntelliJ IDEA, Postman"/>
+
+</div>
+<br/>
 
 ## 🧩 What I Work With
 
@@ -95,7 +115,7 @@ public class Somya {
 - **Evaluation** — Measuring answers and retrieval with eval sets and CI thresholds instead of guessing
 - **Applied ML** — Recommendation engines and content-generation features in live products, not just notebooks
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:3B82F6,100:0F172A&height=3" width="100%"/>
+<br/>
 
 ## 🚀 Featured Projects
 
@@ -126,7 +146,7 @@ An agentic AI assistant built on **LangGraph** that searches the live web with s
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:3B82F6,100:0F172A&height=3" width="100%"/>
+---
 
 <br/>
 
@@ -150,7 +170,7 @@ A full-featured EdTech platform for course creation, purchase, and delivery — 
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:3B82F6,100:0F172A&height=3" width="100%"/>
+---
 
 <br/>
 
@@ -169,8 +189,7 @@ A full-stack news aggregator with AI-generated perspectives, article Q&A, and a 
 [![Live](https://img.shields.io/badge/🔗_Live-newzapp--nine.vercel.app-2563EB?style=for-the-badge)](https://newzapp-nine.vercel.app/)
 [![Repo](https://img.shields.io/badge/📦_Repo-Newzapp-1E3A8A?style=for-the-badge)](https://github.com/Somyabhawsar45/Newzapp)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:3B82F6,100:0F172A&height=3" width="100%"/>
-
+<br/>
 <div align="center">
 
 *Thanks for stopping by — let's build something together.*
