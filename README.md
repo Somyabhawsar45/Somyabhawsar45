@@ -1,33 +1,25 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0F172A&height=190&section=header&text=Somya%20Bhawsar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Shipping%20real%20systems,%20not%20demos&descAlignY=55&descSize=17" width="100%"/>
 
-<a href="https://github.com/Somyabhawsar45">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=620&lines=Building+agentic+AI+systems+with+LangGraph;RAG+you+can+check%3A+page-level+citations;Multi-agent+research+with+a+critic+loop;Full+stack%3A+React+%C2%B7+Spring+Boot+%C2%B7+Node+%C2%B7+FastAPI;Open+to+SDE+roles" alt="Typing intro"/>
-</a>
+### Building agentic AI systems and full stack products
 
-**Full Stack Developer &nbsp;·&nbsp; Java & Spring Boot &nbsp;·&nbsp; Agentic AI (LangGraph / Groq / FAISS) &nbsp;·&nbsp; MERN**
+Full Stack Developer &nbsp;·&nbsp; Java & Spring Boot &nbsp;·&nbsp; Agentic AI (LangGraph / Groq / FAISS) &nbsp;·&nbsp; MERN
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1E3A8A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/somya-bhawsar-9230633a3/)
-[![Gmail](https://img.shields.io/badge/Gmail-1E3A8A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:somyabhawsar194@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-1E3A8A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Somyabhawsar45)
-[![Try Netra](https://img.shields.io/badge/▶_Try_Netra_AI-2563EB?style=for-the-badge)](https://netra-agent.streamlit.app)
-
-<img src="https://komarev.com/ghpvc/?username=Somyabhawsar45&color=1E3A8A&style=flat-square&label=Profile+views" alt="Profile views"/>
+[LinkedIn](https://www.linkedin.com/in/somya-bhawsar-9230633a3/) &nbsp;&nbsp;·&nbsp;&nbsp; [Email](mailto:somyabhawsar194@gmail.com) &nbsp;&nbsp;·&nbsp;&nbsp; [**Try Netra AI →**](https://netra-agent.streamlit.app)
 
 </div>
 <br/>
 
 ## 👋 About
 
-Final-year E&TC Engineering student building agentic AI systems and full stack web apps, currently prepping for SDE placements. I care more about shipping deployed, working software than portfolio filler — every project below is live, not a local demo.
+Final-year E&TC Engineering student building agentic AI systems and full stack web apps. I care more about shipping deployed, working software than portfolio filler — every project below is live, not a local demo.
 
 - 🧠 Built **Netra AI**, an agentic assistant with web search, PDF answers with page citations and multi-agent deep research
 - 🎓 Shipped **Scholr**, a full MERN EdTech platform with real payments, CI, and RBAC
 - 📰 Built **NewsSync**, a news app with AI-generated perspectives and a TF-IDF recommender
 - ⚙️ Comfortable across the stack — React/Next.js on the frontend, Spring Boot, Node and FastAPI on the backend
-- 🎯 Actively interviewing for SDE roles — strong in DSA, systems fundamentals, and full stack delivery
 
 <table>
 <tr>
@@ -37,10 +29,6 @@ Final-year E&TC Engineering student building agentic AI systems and full stack w
 <tr>
 <td>🌱 <b>Learning</b></td>
 <td>Agent evaluation, LLM observability, system design</td>
-</tr>
-<tr>
-<td>🤝 <b>Open to</b></td>
-<td>SDE / AI engineer roles and internships</td>
 </tr>
 <tr>
 <td>📫 <b>Reach me</b></td>
@@ -141,8 +129,7 @@ An agentic AI assistant built on **LangGraph** that searches the live web with s
 - **Measured quality:** 100+ eval questions and 280+ tests with ruff and mypy, all in GitHub Actions CI
 - **Beyond the app:** an MCP server for Claude Desktop / Claude Code, a REST API used by Scholr, and LangSmith tracing
 
-[![Live](https://img.shields.io/badge/🔗_Live-netra--agent.streamlit.app-2563EB?style=for-the-badge)](https://netra-agent.streamlit.app)
-[![Repo](https://img.shields.io/badge/📦_Repo-Agentic--Chatbot-1E3A8A?style=for-the-badge)](https://github.com/Somyabhawsar45/Agentic-Chatbot)
+**[Live demo →](https://netra-agent.streamlit.app)** &nbsp;&nbsp;·&nbsp;&nbsp; **[Source code](https://github.com/Somyabhawsar45/Agentic-Chatbot)**
 
 <br/>
 
@@ -164,9 +151,7 @@ A full-featured EdTech platform for course creation, purchase, and delivery — 
 - AI-powered doubt-solving via Netra AI's API, integrated as a FastAPI microservice
 - Auto-generated course descriptions using Groq's LLM API (`gpt-oss-20b`)
 
-[![Live](https://img.shields.io/badge/🔗_Live-schlor.vercel.app-2563EB?style=for-the-badge)](https://schlor.vercel.app)
-[![API](https://img.shields.io/badge/⚙️_API-Render-1E3A8A?style=for-the-badge)](https://schlor-backend.onrender.com)
-[![Repo](https://img.shields.io/badge/📦_Repo-Schlor-1E3A8A?style=for-the-badge)](https://github.com/Somyabhawsar45/Schlor)
+**[Live demo →](https://schlor.vercel.app)** &nbsp;&nbsp;·&nbsp;&nbsp; **[API](https://schlor-backend.onrender.com)** &nbsp;&nbsp;·&nbsp;&nbsp; **[Source code](https://github.com/Somyabhawsar45/Schlor)**
 
 <br/>
 
@@ -186,8 +171,7 @@ A full-stack news aggregator with AI-generated perspectives, article Q&A, and a 
 - JWT auth with MongoDB-based bookmarking
 - Dark/light mode via CSS variable injection
 
-[![Live](https://img.shields.io/badge/🔗_Live-newzapp--nine.vercel.app-2563EB?style=for-the-badge)](https://newzapp-nine.vercel.app/)
-[![Repo](https://img.shields.io/badge/📦_Repo-Newzapp-1E3A8A?style=for-the-badge)](https://github.com/Somyabhawsar45/Newzapp)
+**[Live demo →](https://newzapp-nine.vercel.app/)** &nbsp;&nbsp;·&nbsp;&nbsp; **[Source code](https://github.com/Somyabhawsar45/Newzapp)**
 
 <br/>
 <div align="center">
